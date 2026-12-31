@@ -217,6 +217,7 @@ describe('base3 CLI roots', () => {
       'glob',
       'list_directory',
       'read_tool_output',
+      'binary_fusion_inquiry',
       'write_todos',
     ])
   })
