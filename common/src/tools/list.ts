@@ -5,6 +5,7 @@ import { addMessageParams } from './params/tool/add-message'
 import { addSubgoalParams } from './params/tool/add-subgoal'
 import { applyPatchParams } from './params/tool/apply-patch'
 import { askUserParams } from './params/tool/ask-user'
+import { binaryFusionInquiryParams } from './params/tool/binary-fusion-inquiry'
 import { browserLogsParams } from './params/tool/browser-logs'
 import { codeSearchParams } from './params/tool/code-search'
 import { cloudPlanReadyParams } from './params/tool/cloud-plan-ready'
@@ -51,6 +52,7 @@ export const toolParams = {
   add_subgoal: addSubgoalParams,
   apply_patch: applyPatchParams,
   ask_user: askUserParams,
+  binary_fusion_inquiry: binaryFusionInquiryParams,
   browser_logs: browserLogsParams,
   code_search: codeSearchParams,
   cloud_plan_ready: cloudPlanReadyParams,

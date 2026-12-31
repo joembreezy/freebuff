@@ -2,6 +2,7 @@ import { handleAddMessage } from './tool/add-message'
 import { handleAddSubgoal } from './tool/add-subgoal'
 import { handleApplyPatch } from './tool/apply-patch'
 import { handleAskUser } from './tool/ask-user'
+import { handleBinaryFusionInquiry } from './tool/binary-fusion-inquiry'
 import { handleBrowserLogs } from './tool/browser-logs'
 import { handleCodeSearch } from './tool/code-search'
 import { handleCloudPlanReady } from './tool/cloud-plan-ready'
@@ -58,6 +59,7 @@ export const codebuffToolHandlers: {
   add_subgoal: handleAddSubgoal,
   apply_patch: handleApplyPatch,
   ask_user: handleAskUser,
+  binary_fusion_inquiry: handleBinaryFusionInquiry,
   browser_logs: handleBrowserLogs,
   code_search: handleCodeSearch,
   cloud_plan_ready: handleCloudPlanReady,
