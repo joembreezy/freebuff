@@ -5,6 +5,7 @@ export type ToolName =
   | 'add_message'
   | 'apply_patch'
   | 'ask_user'
+  | 'binary_fusion_inquiry'
   | 'cloud_plan_ready'
   | 'code_search'
   | 'end_turn'
@@ -42,6 +43,7 @@ export interface ToolParamsMap {
   add_message: AddMessageParams
   apply_patch: ApplyPatchParams
   ask_user: AskUserParams
+  binary_fusion_inquiry: BinaryFusionInquiryParams
   cloud_plan_ready: CloudPlanReadyParams
   code_search: CodeSearchParams
   end_turn: EndTurnParams
@@ -126,6 +128,24 @@ export interface AskUserParams {
       /** Custom error message when pattern fails */
       patternError?: string
     }
+  }[]
+}
+
+export interface BinaryFusionInquiryParams {
+  /** Stable identifier for this inquiry definition. The model answer must repeat it exactly. */
+  definition_key: string
+  /** The question to answer from the inputs. */
+  question: string
+  /** Two or more inputs to compare. Use inputs that disagree, or where one side has missing evidence. */
+  inputs: {
+    /** Unique id for this input within the inquiry. */
+    input_id: string
+    /** Where this input comes from. */
+    source: string
+    /** The claim or text this input makes. */
+    content: string
+    /** Supporting evidence lines for this input. May be empty. */
+    evidence?: string[]
   }[]
 }
 
@@ -308,7 +328,7 @@ export interface RenderUiParams {
   widget: {
     /** Widget type. Currently, the only supported widget is button. */
     type: 'button'
-    /** Short button label shown to the user. */
+    /** Short button label shown to the user */
     text: string
     /** The http:// or https:// URL to open when the user clicks the button. */
     link: string
