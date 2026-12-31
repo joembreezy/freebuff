@@ -29,6 +29,7 @@ export const toolNames = [
   'add_subgoal',
   'add_message',
   'ask_user',
+  'binary_fusion_inquiry',
   'browser_logs',
   'code_search',
   'cloud_plan_ready',
