@@ -207,6 +207,7 @@ export function createBase3(
       'glob',
       'list_directory',
       'read_tool_output',
+      'binary_fusion_inquiry',
       ...(options.workspace ? [] : ['write_todos'] as const),
     ],
 
@@ -229,6 +230,7 @@ Current date: ${PLACEHOLDER.CURRENT_DATE}.
 - ${options.supportsBackgroundCommands === false ? 'Terminal commands run only SYNC here. Use the preview controls for servers. Split long jobs into short commands.' : 'Use BACKGROUND for servers and long jobs, and check their logs. You get a message when it ends only if its result says so. If not, wait for it with a SYNC command, or tell the user you will not be told when it ends.'}
 - Do not run commands that are hard to undo (git push, reset, deploy) unless the user asks.
 - Stay in the project folder. Do not read outside it unless the user gives you the path.
+- Use binary_fusion_inquiry when two inputs disagree or one side has missing evidence. Report its verdict, and start a follow-up inquiry only when the verdict's recursion decision is true.
 
 ${agentMessagesGuidance(TURN_ENDING_RULE, { todos: !options.workspace })}
 
